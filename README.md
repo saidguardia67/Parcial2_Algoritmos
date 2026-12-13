@@ -41,4 +41,4 @@ Se realizan pruebas con identificadores existentes y no existentes.
 Abrir main.py en un entorno compatible con Python 3 y ejecutar el programa.
 
 ## Autor
-Estudiante de Ingenieria de Sistemas.
+Estudiante de Ingenieria de Sistemas- Said Guardia.
